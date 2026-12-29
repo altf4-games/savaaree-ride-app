@@ -1,5 +1,5 @@
 // Initialize the map
-const apiKey = "pCKjhiDCnrgyjAqbqaeEMeJYmenJGWz6";
+const apiKey = window.APP_CONFIG.TOMTOM_API_KEY;
 
 var map = tt.map({
   key: apiKey,
